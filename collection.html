@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PrathiNav</title>
+
+    <!--Google Fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+    <!--My css-->
+    <link rel="stylesheet" href="style.css">
+
+    <!--Font Awesome icon-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+<!--Navbar-->
+<nav class="navbar">
+    <h1>PrathiNav</h1>
+    
+    <div class="navbar-links">
+        <p class="navbar-links"><a href="index.html">Home</a></p>
+        <p class="navbar-links"><a href="collection.html">collections</a></p>
+        <p class="navbar-links"><a href="contact.html">contact</a></p>
+    </div>
+
+    <div class="navbar-menu-toggle" onclick="showNavbar()">
+        <i class="fa-solid fa-bars"></i>
+
+    </div>
+</nav>
+
+<!--side navbar-->
+<div class="side-navbar">
+<p style="text-align:right;"onclick="closeNavbar()">
+    <i class="fa-solid fa-xmark"></i>
+</p>
+<div class="side-navbar-links">
+        <p class="side-navbar-links"><a href="index.html">Home</a></p>
+        <p class="side-navbar-links"><a href="collection.html">collections</a></p>
+        <p class="side-navbar-links"><a href="contact.html">contact</a></p>
+    </div>
+
+</div>
+
+<!--product-->
+<div class="product-section">
+    <form class="product-search">
+        <input type="text" id="search" placeholder="Search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+    </form>
+    <div class="products" id="products">
+        <div class="products-box">
+            <img src="cltion 1.jpg" alt=""width="150" height="200">
+            <img src="cltion 1.1.jpg" alt=""width="150" height="200">
+            <img src="cltion 1.2.webp" alt=""width="150" height="200">
+            <p>Women's Wear</p>
+        </div>
+        <div class="products-box">
+            <img src="cltion 2.jpg" alt=""width="150" height="200">
+            <img src="cltion 2.1.jpg" alt=""width="150" height="200">
+            <img src="cltion 2.2.webp" alt=""width="150" height="200">
+            <p>Boy kids Wear</p>
+        </div>
+        <div class="products-box">
+            <img src="cltion 3.webp" alt=""width="150" height="200">
+            <img src="cltion 3.1.jpg" alt=""width="150" height="200">
+            <img src="cltion 3.2.jpg" alt=""width="150" height="200">
+            <p>New Born Wear</p>
+        </div>
+        <div class="products-box">
+            <img src="cltion 4.jpg" alt=""width="150" height="200">
+            <img src="cltion 4.1.jpg" alt=""width="150" height="200">
+            <img src="cltion 4.2.avif" alt=""width="150" height="200">
+            <p>Gym Wear</p>
+        </div>
+        <div class="products-box">
+            <img src="cltion 5,.jpg" alt="" width="150" height="200">
+            <img src="cltion 5.1.webp" alt="" width="150" height="200">
+            <img src="cltion 5.2.avif" alt="" width="150" height="200">
+            <p>Girl kids Wear</p>
+        </div>
+        <div class="products-box">
+            <img src="cltion 6.webp" alt="" width="150" height="200">
+            <img src="cltion 6.1.webp" alt="" width="150" height="200">
+            <img src="cltion 6.2.webp" alt="" width="150" height="200">
+            <p>Men's Ethnic Wear</p>
+        </div>
+        <div class="products-box">
+            <img src="cltion 7.jpg" alt="" width="150" height="200">
+            <img src="cltion 7.1.webp" alt="" width="150" height="200">
+            <img src="cltion 7.2.jpg" alt="" width="150" height="200">
+            <p>Women's Ethnic Wear</p>
+        </div>
+        <div class="products-box">
+            <img src="cltion 8.webp" alt="" width="150" height="200">
+            <img src="cltion 8.1.jpg" alt="" width="150" height="200">
+            <img src="cltion 8.2.jpg" alt="" width="150" height="200">
+            <p>Sarees</p>
+        </div>
+        <div class="products-box">
+            <img src="cltion 9.webp" alt="" width="150" height="200">
+            <img src="cltion 9.1.webp" alt="" width="150" height="200">
+            <img src="cltion 9.2.jpg" alt="" width="150" height="200">
+            <p>Night Wear</p>
+        </div>
+        <div class="products-box">
+            <img src="cltion 10.webp" alt="" width="150" height="200">
+            <img src="cltion 10.1.webp" alt="" width="150" height="200">
+            <img src="cltion 10.2.avif" alt="" width="150" height="200">
+            <p> Undergarments</p>
+        </div>
+        
+    </div>
+</div>
+
+<!--footer-->
+<div class="footer">
+    <div class="footer-container">
+        <div class="footer-box-1">
+            <h2 class="headingText">PrathiNav</h2>
+            <p>Designed for today, styled for every day. Our brand delivers fresh fashion with comfort, quality, and confidence at its core.</p>
+            <div class="footer-icon-container">
+               <i class="fa-brands fa-instagram" style="color:#ffffff"></i>
+                <i class="fa-brands fa-twitter" style="color:#ffffff"></i>
+                 <i class="fa-brands fa-facebook" style="color:#ffffff"></i>
+            </div>
+        </div>
+    </div>
+    <p>@PrathiNav.com</p>
+</div>
+
+
+<!--my javascript-->
+<script src="collection.js"></script>
+</body>
+</html>
